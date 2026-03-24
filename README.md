@@ -1,4 +1,8 @@
-# booru.dl
+# booru.dl (legacy)
+
+> ⚠️ **This is the legacy web-only version.** I strongly recommend using the new version, which is a full desktop application for Windows with significantly more features, custom site support, and no Python setup required. You can download it and read about the new features here: **[booru.dl Electron App](https://gitlab.com/sp4r0ww/booru.dl)**
+
+---
 
 Image scraper and browser for booru sites with a web UI. Downloads in highest available resolution (prefers PNG over JPEG).
 
